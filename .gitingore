@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables (if you add later)
+.env
+
+# Database files (you have expenses.db)
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Build files
+dist/
+build/
+
+# Python version file (optional)
+.python-version
+
+# UV lock file (optional: ignore if not needed in repo)
+uv.lock
