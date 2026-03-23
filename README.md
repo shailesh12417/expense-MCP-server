@@ -33,7 +33,7 @@ pip install fastmcp aiosqlite
 ## 🚀 Running the Server
 
 ```bash
-python server.py
+python main.py
 ```
 
 The server initializes the SQLite database automatically on first run and starts listening for MCP connections.
